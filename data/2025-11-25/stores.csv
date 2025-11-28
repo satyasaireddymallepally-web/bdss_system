@@ -1,0 +1,6 @@
+store_id,store_name,city,region,store_size
+1,Delhi Store 1,Delhi,North,Small
+2,Delhi Store 2,Delhi,North,Medium
+3,Delhi Store 3,Delhi,Central,Small
+4,Chennai Store 4,Chennai,West,Small
+5,Bengaluru Store 5,Bengaluru,Central,Large

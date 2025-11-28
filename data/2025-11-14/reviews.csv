@@ -1,0 +1,913 @@
+date,product_id,rating,review_text,sentiment_score
+2025-10-20,8,2,Very bad experience with this beauty. Delivery was fast.,-0.302
+2025-06-12,40,5,Very perfect product. Works as described.,0.402
+2025-11-11,18,5,Stopped working after a week. I excellent it and will buy again.,0.694
+2025-09-12,83,2,I am terrible with the product. Stopped working after a week.,-0.186
+2025-09-09,3,5,Good value for money. I recommended it and will buy again.,0.762
+2025-01-26,93,5,I absolutely very useful this grocery. Works as described.,0.626
+2025-03-26,27,2,Delivery was fast. This is disappointed and not recommended.,-0.103
+2025-05-14,73,4,I absolutely recommended this sports. Works as described.,0.655
+2025-01-03,83,4,Very perfect product. Customer service helped quickly.,0.825
+2025-04-07,55,3,Colors look slightly different from photos. It's okay for the price.,0.311
+2025-06-22,46,5,Very amazing product. Delivery was fast.,0.854
+2025-08-15,13,5,I absolutely perfect this automotive. Colors look slightly different from photos.,0.822
+2025-05-10,64,5,Customer service helped quickly. I love it and will buy again.,0.604
+2025-03-19,45,4,I absolutely very useful this sports. Packaging was poor.,0.719
+2025-01-06,37,4,Very recommended product. Packaging was poor.,0.755
+2025-06-12,67,4,I absolutely love this grocery. Stopped working after a week.,0.635
+2025-06-17,18,5,Very high quality product. Delivery was fast.,0.696
+2025-02-01,79,4,Very perfect product. Colors look slightly different from photos.,0.415
+2025-02-18,63,5,I absolutely very useful this automotive. Packaging was poor.,0.858
+2025-08-08,11,4,Very excellent product. Delivery was fast.,0.567
+2025-07-07,95,5,I absolutely excellent this home & kitchen. Customer service helped quickly.,0.732
+2025-10-28,76,4,Delivery was fast. I high quality it and will buy again.,0.992
+2024-12-29,53,4,I absolutely perfect this stationery. Colors look slightly different from photos.,0.477
+2025-01-16,19,1,Very low quality experience with this home & kitchen. Delivery was fast.,-0.74
+2025-11-11,4,3,Works as described. It's okay for the price.,0.063
+2025-01-17,60,5,Customer service helped quickly. I recommended it and will buy again.,0.662
+2025-02-19,80,5,Customer service helped quickly. I excellent it and will buy again.,0.713
+2025-03-07,86,5,I absolutely perfect this clothing. Works as described.,0.938
+2025-01-30,62,3,Good value for money. It's okay for the price.,0.318
+2025-01-08,48,2,Stopped working after a week. This is low quality and not recommended.,-0.928
+2025-03-31,6,3,The toys is average. Delivery was fast.,0.386
+2024-11-19,95,3,"It works fine, nothing special. Delivery was fast.",0.128
+2025-11-12,61,1,Very disappointed experience with this home & kitchen. Stopped working after a week.,-0.485
+2025-08-05,73,3,Delivery was fast. It's okay for the price.,0.203
+2024-12-08,73,4,Very amazing product. Works as described.,0.543
+2025-04-19,33,3,"It works works, nothing special. Delivery was fast.",0.175
+2024-12-21,11,4,Very excellent product. Works as described.,0.481
+2025-03-07,48,4,I absolutely high quality this automotive. Packaging was poor.,0.838
+2025-07-30,50,5,Very high quality product. Works as described.,0.659
+2025-02-24,29,1,Delivery was fast. This is disappointed and not recommended.,-0.879
+2025-10-21,24,5,Packaging was poor. I love it and will buy again.,0.571
+2025-01-12,9,4,Colors look slightly different from photos. I high quality it and will buy again.,0.8
+2025-05-30,94,3,The books is fine. Colors look slightly different from photos.,0.393
+2025-06-21,71,5,Very amazing product. Customer service helped quickly.,0.53
+2025-01-08,72,3,Stopped working after a week. It's okay for the price.,0.151
+2025-08-16,43,5,Packaging was poor. I high quality it and will buy again.,0.833
+2025-03-18,9,5,Customer service helped quickly. I excellent it and will buy again.,0.623
+2024-12-14,81,5,I absolutely very useful this sports. Delivery was fast.,0.568
+2024-12-02,75,5,Very amazing product. Works as described.,0.482
+2025-08-20,72,4,I absolutely love this books. Colors look slightly different from photos.,0.55
+2025-01-06,54,5,Good value for money. I amazing it and will buy again.,0.71
+2025-01-30,74,5,Packaging was poor. I excellent it and will buy again.,0.749
+2025-09-14,94,5,Works as described. I love it and will buy again.,0.765
+2025-01-02,4,4,Very high quality product. Delivery was fast.,0.439
+2025-10-04,95,3,"It works works, nothing special. Colors look slightly different from photos.",-0.002
+2025-07-29,31,5,Stopped working after a week. I excellent it and will buy again.,0.926
+2025-04-12,12,5,I absolutely very useful this toys. Good value for money.,0.864
+2025-09-05,84,5,Very perfect product. Works as described.,0.747
+2025-07-08,87,1,I am low quality with the product. Good value for money.,-0.413
+2025-03-03,56,5,Stopped working after a week. I recommended it and will buy again.,0.897
+2025-09-02,50,4,Delivery was fast. I love it and will buy again.,0.922
+2025-08-04,87,4,Works as described. I recommended it and will buy again.,0.875
+2025-03-10,38,4,I absolutely excellent this books. Delivery was fast.,0.622
+2024-11-29,23,3,Good value for money. It's okay for the price.,0.119
+2025-02-18,95,5,I absolutely very useful this home & kitchen. Works as described.,0.48
+2025-04-03,15,5,Very excellent product. Stopped working after a week.,0.573
+2025-05-03,89,3,Packaging was poor. It's okay for the price.,-0.02
+2025-08-26,96,5,I absolutely amazing this beauty. Good value for money.,0.99
+2025-10-15,87,4,Very amazing product. Works as described.,0.494
+2025-01-08,56,5,Very high quality product. Delivery was fast.,0.631
+2025-05-02,84,3,"It works decent, nothing special. Good value for money.",0.063
+2025-03-30,64,4,Very recommended product. Customer service helped quickly.,0.592
+2025-10-03,97,5,Very amazing product. Customer service helped quickly.,0.469
+2025-04-27,94,1,Colors look slightly different from photos. This is terrible and not recommended.,-0.954
+2025-03-06,86,4,Very high quality product. Works as described.,0.514
+2025-01-14,39,4,Colors look slightly different from photos. I recommended it and will buy again.,0.694
+2025-02-06,42,4,Colors look slightly different from photos. I recommended it and will buy again.,0.798
+2024-12-24,31,4,I absolutely very useful this beauty. Delivery was fast.,0.748
+2025-06-03,33,3,The automotive is as expected. Packaging was poor.,0.228
+2025-05-13,12,5,Stopped working after a week. I love it and will buy again.,0.425
+2025-06-12,96,3,The beauty is as expected. Works as described.,0.195
+2024-11-26,20,5,Packaging was poor. I very useful it and will buy again.,0.53
+2025-02-20,59,3,Packaging was poor. It's okay for the price.,0.188
+2025-09-19,51,3,"It works average, nothing special. Good value for money.",0.094
+2025-10-03,14,4,Very amazing product. Packaging was poor.,0.542
+2025-04-18,12,4,I absolutely love this toys. Delivery was fast.,0.638
+2025-09-01,57,4,Good value for money. I high quality it and will buy again.,0.834
+2025-06-22,20,5,I absolutely very useful this home & kitchen. Colors look slightly different from photos.,0.874
+2025-02-14,41,4,Packaging was poor. I love it and will buy again.,0.693
+2025-06-19,100,5,I absolutely very useful this beauty. Works as described.,0.655
+2025-02-24,43,5,I absolutely amazing this beauty. Delivery was fast.,0.993
+2025-07-17,23,3,The automotive is decent. Good value for money.,0.143
+2025-07-15,69,5,Very amazing product. Colors look slightly different from photos.,0.744
+2025-03-08,88,4,I absolutely very useful this clothing. Colors look slightly different from photos.,0.504
+2025-07-05,87,5,Very perfect product. Works as described.,0.635
+2025-03-18,82,3,Delivery was fast. It's okay for the price.,0.008
+2025-07-17,21,4,Very excellent product. Customer service helped quickly.,0.601
+2025-08-17,5,5,I absolutely high quality this home & kitchen. Packaging was poor.,0.542
+2025-04-06,6,4,I absolutely perfect this toys. Good value for money.,0.455
+2025-04-20,99,4,Very perfect product. Packaging was poor.,0.713
+2025-04-22,98,4,Works as described. I love it and will buy again.,0.546
+2025-11-06,58,5,Very high quality product. Works as described.,0.6
+2025-02-16,44,3,The grocery is works. Works as described.,0.224
+2025-04-30,97,5,Very very useful product. Packaging was poor.,0.505
+2025-10-04,92,5,I absolutely amazing this sports. Colors look slightly different from photos.,0.986
+2025-05-26,24,2,Very not worth experience with this home & kitchen. Packaging was poor.,-0.308
+2025-09-20,67,4,Works as described. I very useful it and will buy again.,0.942
+2025-03-19,48,4,Delivery was fast. I very useful it and will buy again.,0.882
+2025-07-11,59,5,Very very useful product. Customer service helped quickly.,0.859
+2025-05-05,92,5,Stopped working after a week. I high quality it and will buy again.,0.729
+2025-09-13,44,5,I absolutely very useful this grocery. Delivery was fast.,0.576
+2025-08-09,84,3,The home & kitchen is as expected. Works as described.,0.152
+2025-04-04,29,4,Customer service helped quickly. I love it and will buy again.,0.644
+2025-02-13,62,5,Very high quality product. Works as described.,0.941
+2024-12-24,36,4,Customer service helped quickly. I high quality it and will buy again.,0.804
+2025-08-07,60,4,I absolutely recommended this toys. Good value for money.,0.584
+2025-09-27,22,4,Good value for money. I excellent it and will buy again.,0.429
+2025-08-04,16,4,Very amazing product. Packaging was poor.,0.733
+2025-04-06,65,5,Colors look slightly different from photos. I love it and will buy again.,0.565
+2025-09-04,27,3,"It works works, nothing special. Delivery was fast.",0.15
+2025-04-06,68,1,I am bad with the product. Good value for money.,-0.835
+2025-11-05,91,4,Very love product. Good value for money.,0.674
+2025-06-29,99,5,Good value for money. I love it and will buy again.,0.946
+2025-04-07,39,5,I absolutely excellent this clothing. Stopped working after a week.,0.661
+2025-08-12,60,4,Very perfect product. Good value for money.,0.59
+2025-02-17,44,4,Very excellent product. Delivery was fast.,0.972
+2025-09-08,94,3,Good value for money. It's okay for the price.,0.333
+2025-10-18,86,3,"It works as expected, nothing special. Delivery was fast.",0.317
+2025-10-23,99,5,I absolutely amazing this beauty. Delivery was fast.,0.489
+2025-06-24,97,5,I absolutely love this grocery. Works as described.,0.597
+2025-08-11,55,3,"It works works, nothing special. Good value for money.",0.213
+2025-10-24,24,5,I absolutely perfect this home & kitchen. Good value for money.,0.941
+2025-09-05,62,5,Stopped working after a week. I recommended it and will buy again.,0.685
+2025-05-08,80,5,Very high quality product. Packaging was poor.,0.795
+2025-10-13,93,4,Packaging was poor. I love it and will buy again.,0.725
+2025-10-17,81,5,I absolutely very useful this sports. Customer service helped quickly.,0.903
+2025-06-03,2,3,The sports is average. Stopped working after a week.,0.237
+2025-08-11,25,4,I absolutely very useful this home & kitchen. Delivery was fast.,0.795
+2025-04-20,48,5,Very perfect product. Works as described.,0.996
+2025-09-09,91,3,"It works decent, nothing special. Good value for money.",0.172
+2025-02-10,77,1,I am low quality with the product. Customer service helped quickly.,-0.113
+2025-09-15,72,4,Very perfect product. Packaging was poor.,0.529
+2025-02-07,12,4,Stopped working after a week. I high quality it and will buy again.,0.829
+2025-05-16,17,3,Colors look slightly different from photos. It's okay for the price.,0.211
+2025-05-23,95,4,I absolutely excellent this home & kitchen. Customer service helped quickly.,0.68
+2024-12-25,30,2,Very broke experience with this sports. Works as described.,-0.181
+2025-01-26,89,4,Colors look slightly different from photos. I excellent it and will buy again.,0.646
+2024-11-22,6,4,Very very useful product. Delivery was fast.,0.476
+2025-08-12,9,2,I am low quality with the product. Packaging was poor.,-0.817
+2024-12-07,28,1,I am bad with the product. Works as described.,-0.29
+2025-02-19,74,5,Packaging was poor. I high quality it and will buy again.,0.882
+2025-03-14,10,1,I am low quality with the product. Packaging was poor.,-0.616
+2025-05-26,3,5,I absolutely recommended this beauty. Delivery was fast.,0.716
+2025-07-17,99,5,Very excellent product. Customer service helped quickly.,0.826
+2025-02-18,94,5,Packaging was poor. I excellent it and will buy again.,0.791
+2025-06-22,21,5,Packaging was poor. I very useful it and will buy again.,0.659
+2024-12-30,8,5,I absolutely very useful this beauty. Works as described.,0.829
+2025-05-12,85,3,"It works average, nothing special. Customer service helped quickly.",0.269
+2025-10-02,99,3,The beauty is average. Works as described.,0.169
+2025-03-23,92,1,Very broke experience with this sports. Packaging was poor.,-0.608
+2025-10-11,82,4,Colors look slightly different from photos. I recommended it and will buy again.,0.54
+2025-01-03,69,5,Very very useful product. Stopped working after a week.,0.687
+2025-01-12,31,4,Stopped working after a week. I love it and will buy again.,0.912
+2025-02-02,18,5,Colors look slightly different from photos. I excellent it and will buy again.,0.974
+2025-06-22,31,3,Works as described. It's okay for the price.,0.281
+2024-12-14,100,4,Packaging was poor. I recommended it and will buy again.,0.549
+2025-07-22,87,5,I absolutely high quality this automotive. Works as described.,0.642
+2025-06-04,28,4,Packaging was poor. I recommended it and will buy again.,0.803
+2025-08-29,1,4,Very high quality product. Delivery was fast.,0.789
+2025-10-20,87,4,Delivery was fast. I excellent it and will buy again.,0.67
+2025-08-02,8,4,I absolutely perfect this beauty. Good value for money.,0.998
+2025-06-19,53,3,"It works works, nothing special. Packaging was poor.",0.015
+2025-04-06,84,4,I absolutely amazing this home & kitchen. Customer service helped quickly.,0.552
+2025-05-12,51,4,I absolutely recommended this beauty. Packaging was poor.,0.992
+2025-07-13,20,4,Delivery was fast. I love it and will buy again.,0.479
+2025-03-21,7,5,Very perfect product. Packaging was poor.,0.49
+2025-07-26,21,4,I absolutely love this grocery. Packaging was poor.,0.57
+2025-04-28,75,3,The clothing is fine. Stopped working after a week.,0.08
+2025-03-31,83,4,Very excellent product. Delivery was fast.,0.845
+2024-11-17,42,5,Colors look slightly different from photos. I excellent it and will buy again.,0.506
+2025-08-22,59,4,Very love product. Works as described.,0.713
+2025-01-31,61,5,I absolutely excellent this home & kitchen. Packaging was poor.,0.848
+2025-01-22,10,3,"It works okay, nothing special. Customer service helped quickly.",0.108
+2025-06-14,65,4,Very love product. Delivery was fast.,0.455
+2024-12-23,72,4,Very love product. Good value for money.,0.679
+2025-08-20,55,5,Very love product. Delivery was fast.,0.753
+2025-05-12,94,4,Very amazing product. Customer service helped quickly.,0.566
+2025-06-26,78,5,Packaging was poor. I very useful it and will buy again.,0.823
+2025-10-26,72,4,Very recommended product. Stopped working after a week.,0.411
+2025-06-17,28,4,Good value for money. I perfect it and will buy again.,0.814
+2025-10-29,6,5,Delivery was fast. I high quality it and will buy again.,0.953
+2025-07-16,8,1,I am not worth with the product. Works as described.,-0.535
+2024-11-26,53,4,Customer service helped quickly. I love it and will buy again.,0.887
+2025-05-30,56,5,Very recommended product. Packaging was poor.,0.768
+2025-02-16,42,3,The grocery is as expected. Stopped working after a week.,0.276
+2025-08-15,79,5,Colors look slightly different from photos. I excellent it and will buy again.,0.931
+2025-04-12,43,4,Customer service helped quickly. I high quality it and will buy again.,0.823
+2025-07-31,91,3,The books is fine. Stopped working after a week.,0.208
+2025-06-02,70,4,I absolutely high quality this electronics. Customer service helped quickly.,0.653
+2025-11-05,27,4,I absolutely recommended this grocery. Colors look slightly different from photos.,0.962
+2025-04-17,86,4,Very love product. Delivery was fast.,0.41
+2025-09-15,6,5,Good value for money. I amazing it and will buy again.,0.515
+2025-04-22,19,5,Very excellent product. Delivery was fast.,0.554
+2025-06-17,81,5,Stopped working after a week. I excellent it and will buy again.,0.63
+2025-06-19,29,4,I absolutely recommended this electronics. Colors look slightly different from photos.,0.41
+2025-10-24,7,4,Very excellent product. Good value for money.,0.748
+2025-04-28,64,4,Very recommended product. Delivery was fast.,0.576
+2025-05-01,9,4,Very perfect product. Packaging was poor.,0.47
+2025-08-10,91,4,Very love product. Delivery was fast.,0.683
+2025-05-14,19,5,I absolutely amazing this home & kitchen. Customer service helped quickly.,0.473
+2025-06-27,83,1,Works as described. This is bad and not recommended.,-0.156
+2025-06-22,45,5,I absolutely excellent this sports. Packaging was poor.,0.609
+2024-12-26,70,3,"It works fine, nothing special. Colors look slightly different from photos.",0.39
+2025-07-17,72,5,Very recommended product. Delivery was fast.,0.599
+2025-03-18,12,5,Packaging was poor. I amazing it and will buy again.,0.775
+2025-04-24,76,5,Delivery was fast. I love it and will buy again.,0.452
+2025-02-07,69,5,I absolutely high quality this clothing. Good value for money.,0.666
+2025-02-03,31,3,The beauty is okay. Delivery was fast.,0.18
+2025-03-08,97,4,Works as described. I high quality it and will buy again.,0.565
+2025-09-03,88,5,I absolutely perfect this clothing. Customer service helped quickly.,0.664
+2025-06-22,3,5,Very love product. Packaging was poor.,0.757
+2025-02-15,43,4,Customer service helped quickly. I recommended it and will buy again.,0.821
+2024-12-26,7,4,Stopped working after a week. I perfect it and will buy again.,0.662
+2025-04-06,56,5,Customer service helped quickly. I excellent it and will buy again.,0.675
+2025-07-11,71,3,"It works average, nothing special. Works as described.",-0.018
+2025-01-06,49,4,Stopped working after a week. I excellent it and will buy again.,0.497
+2025-07-04,71,5,I absolutely amazing this books. Customer service helped quickly.,0.67
+2025-05-24,89,1,Very not worth experience with this books. Colors look slightly different from photos.,-0.809
+2025-05-20,81,5,I absolutely amazing this sports. Customer service helped quickly.,0.703
+2025-02-21,93,3,The grocery is decent. Colors look slightly different from photos.,0.383
+2025-02-17,6,5,I absolutely love this toys. Stopped working after a week.,0.446
+2025-09-09,95,4,I absolutely love this home & kitchen. Good value for money.,0.92
+2025-07-05,55,5,Colors look slightly different from photos. I recommended it and will buy again.,0.627
+2025-03-11,88,4,Very amazing product. Packaging was poor.,0.723
+2025-06-05,81,5,Colors look slightly different from photos. I perfect it and will buy again.,0.715
+2024-12-04,68,5,I absolutely high quality this sports. Customer service helped quickly.,0.57
+2025-02-28,65,3,Good value for money. It's okay for the price.,0.014
+2025-10-17,55,4,Very amazing product. Colors look slightly different from photos.,0.819
+2025-05-25,43,3,The beauty is okay. Colors look slightly different from photos.,0.231
+2025-05-24,71,3,The books is fine. Good value for money.,0.044
+2025-10-30,7,3,The electronics is works. Works as described.,-0.017
+2025-10-17,72,4,Very perfect product. Delivery was fast.,0.477
+2025-08-18,92,3,The sports is decent. Customer service helped quickly.,0.249
+2025-06-16,94,1,I am poor with the product. Customer service helped quickly.,-0.997
+2024-12-06,45,5,Delivery was fast. I love it and will buy again.,0.907
+2025-08-15,88,4,Very amazing product. Stopped working after a week.,0.509
+2025-05-17,55,5,Very amazing product. Good value for money.,0.964
+2025-01-01,47,4,Very very useful product. Works as described.,0.423
+2025-09-06,20,5,Colors look slightly different from photos. I love it and will buy again.,0.608
+2025-09-06,82,5,I absolutely very useful this electronics. Customer service helped quickly.,0.491
+2025-11-03,39,2,I am not worth with the product. Good value for money.,-0.757
+2025-04-08,49,4,Packaging was poor. I amazing it and will buy again.,0.429
+2025-02-15,28,5,Very very useful product. Works as described.,0.823
+2025-07-01,29,5,I absolutely very useful this electronics. Packaging was poor.,0.912
+2025-01-29,46,5,Very high quality product. Works as described.,0.45
+2025-09-04,98,5,I absolutely recommended this stationery. Colors look slightly different from photos.,0.644
+2025-03-05,36,4,Delivery was fast. I amazing it and will buy again.,0.418
+2024-12-26,47,5,I absolutely recommended this grocery. Works as described.,0.954
+2025-04-30,3,5,Good value for money. I high quality it and will buy again.,0.786
+2025-10-21,55,3,The grocery is okay. Packaging was poor.,0.151
+2024-11-27,3,5,I absolutely perfect this beauty. Stopped working after a week.,0.429
+2025-04-29,50,5,Very very useful product. Packaging was poor.,0.683
+2025-01-27,35,5,I absolutely perfect this grocery. Colors look slightly different from photos.,0.787
+2025-09-12,43,4,Customer service helped quickly. I recommended it and will buy again.,0.635
+2025-11-14,76,4,Stopped working after a week. I amazing it and will buy again.,0.497
+2025-11-14,76,5,Very recommended product. Customer service helped quickly.,0.401
+2025-01-30,94,5,Stopped working after a week. I amazing it and will buy again.,0.935
+2025-09-23,31,2,Very terrible experience with this beauty. Good value for money.,-0.135
+2025-03-01,38,3,"It works as expected, nothing special. Works as described.",0.027
+2025-10-14,56,5,Colors look slightly different from photos. I high quality it and will buy again.,0.476
+2025-09-10,29,1,Packaging was poor. This is disappointed and not recommended.,-0.304
+2025-07-11,74,5,I absolutely recommended this stationery. Works as described.,0.524
+2025-07-06,41,5,I absolutely recommended this books. Stopped working after a week.,0.723
+2025-02-18,66,3,The books is fine. Colors look slightly different from photos.,0.277
+2025-06-21,86,5,Very perfect product. Colors look slightly different from photos.,0.828
+2024-11-30,98,4,Very recommended product. Stopped working after a week.,0.605
+2025-09-04,41,4,Works as described. I amazing it and will buy again.,0.552
+2025-07-11,18,4,Works as described. I amazing it and will buy again.,0.988
+2025-10-03,27,5,Very perfect product. Colors look slightly different from photos.,0.689
+2025-01-24,89,5,Works as described. I recommended it and will buy again.,0.521
+2025-08-28,42,5,Very high quality product. Delivery was fast.,0.834
+2025-09-23,68,3,The sports is okay. Good value for money.,0.356
+2025-11-10,96,3,The beauty is average. Packaging was poor.,-0.005
+2025-08-24,48,4,Good value for money. I high quality it and will buy again.,0.477
+2025-03-25,56,4,Colors look slightly different from photos. I amazing it and will buy again.,0.536
+2025-07-13,51,5,Very amazing product. Customer service helped quickly.,0.407
+2025-10-12,1,4,Good value for money. I perfect it and will buy again.,0.476
+2025-09-21,55,5,I absolutely recommended this grocery. Customer service helped quickly.,0.522
+2025-10-02,25,5,Very amazing product. Stopped working after a week.,0.418
+2025-07-15,94,5,I absolutely high quality this books. Works as described.,0.905
+2025-07-20,45,4,Colors look slightly different from photos. I perfect it and will buy again.,0.499
+2025-02-06,82,3,The electronics is fine. Good value for money.,0.391
+2024-11-25,37,5,I absolutely recommended this stationery. Colors look slightly different from photos.,0.513
+2025-03-03,10,4,Very perfect product. Colors look slightly different from photos.,0.421
+2024-12-24,41,4,I absolutely high quality this books. Works as described.,0.551
+2025-07-15,19,5,I absolutely recommended this home & kitchen. Customer service helped quickly.,0.713
+2024-12-21,4,1,I am disappointed with the product. Good value for money.,-0.77
+2025-01-16,30,5,Works as described. I amazing it and will buy again.,0.559
+2025-09-10,94,5,Good value for money. I perfect it and will buy again.,0.948
+2025-11-13,40,3,"It works fine, nothing special. Delivery was fast.",0.074
+2025-10-06,71,4,Very recommended product. Stopped working after a week.,0.693
+2025-04-25,50,4,Very high quality product. Colors look slightly different from photos.,0.711
+2024-12-08,37,4,Customer service helped quickly. I perfect it and will buy again.,0.941
+2024-12-27,10,4,Very amazing product. Delivery was fast.,0.953
+2025-09-04,1,4,Very excellent product. Delivery was fast.,0.588
+2025-07-22,81,4,I absolutely high quality this sports. Stopped working after a week.,0.739
+2024-12-05,73,3,"It works average, nothing special. Stopped working after a week.",0.126
+2025-10-02,58,5,I absolutely high quality this electronics. Packaging was poor.,0.754
+2025-06-09,69,1,I am low quality with the product. Works as described.,-0.682
+2025-05-14,53,4,Very excellent product. Customer service helped quickly.,0.867
+2025-01-03,35,4,Colors look slightly different from photos. I amazing it and will buy again.,0.874
+2025-01-20,65,3,Good value for money. It's okay for the price.,-0.033
+2025-02-20,42,4,I absolutely high quality this grocery. Stopped working after a week.,0.416
+2025-10-18,17,4,I absolutely recommended this clothing. Good value for money.,0.818
+2025-05-07,75,3,"It works okay, nothing special. Delivery was fast.",0.261
+2025-07-03,40,1,Works as described. This is low quality and not recommended.,-0.523
+2025-05-12,13,5,Colors look slightly different from photos. I recommended it and will buy again.,0.468
+2025-10-26,52,3,Delivery was fast. It's okay for the price.,0.324
+2025-01-19,20,4,Customer service helped quickly. I recommended it and will buy again.,0.808
+2025-02-05,95,5,Good value for money. I recommended it and will buy again.,0.858
+2025-01-25,8,5,Delivery was fast. I recommended it and will buy again.,0.548
+2025-01-07,63,3,The automotive is okay. Customer service helped quickly.,0.329
+2024-12-17,35,5,Very love product. Packaging was poor.,0.509
+2025-06-09,71,5,Very perfect product. Packaging was poor.,0.782
+2024-11-22,80,4,Very perfect product. Colors look slightly different from photos.,0.429
+2025-02-14,34,5,I absolutely love this clothing. Customer service helped quickly.,0.755
+2025-03-03,81,4,I absolutely love this sports. Stopped working after a week.,0.82
+2025-01-10,35,3,Packaging was poor. It's okay for the price.,0.379
+2025-09-12,22,5,Customer service helped quickly. I perfect it and will buy again.,0.427
+2025-04-08,100,5,I absolutely high quality this beauty. Packaging was poor.,0.819
+2025-11-12,48,4,Stopped working after a week. I excellent it and will buy again.,0.938
+2025-05-02,48,4,Very excellent product. Works as described.,0.582
+2025-04-20,63,5,Works as described. I amazing it and will buy again.,0.469
+2025-02-18,70,4,Works as described. I excellent it and will buy again.,0.426
+2025-10-03,49,4,Very love product. Stopped working after a week.,0.632
+2025-09-28,100,5,I absolutely very useful this beauty. Customer service helped quickly.,0.97
+2025-05-11,40,4,I absolutely very useful this toys. Packaging was poor.,0.526
+2025-02-04,34,5,Colors look slightly different from photos. I love it and will buy again.,0.986
+2024-12-27,38,5,I absolutely amazing this books. Colors look slightly different from photos.,0.744
+2024-12-17,74,4,Very excellent product. Works as described.,0.811
+2025-09-23,5,2,Very not worth experience with this home & kitchen. Customer service helped quickly.,-0.443
+2025-04-27,20,4,I absolutely amazing this home & kitchen. Stopped working after a week.,0.838
+2025-01-09,41,4,I absolutely love this books. Packaging was poor.,0.888
+2025-11-10,97,5,Good value for money. I excellent it and will buy again.,0.811
+2025-06-08,9,4,Very love product. Stopped working after a week.,0.7
+2025-07-13,86,3,Works as described. It's okay for the price.,0.166
+2024-11-23,34,4,Delivery was fast. I recommended it and will buy again.,0.482
+2025-08-13,38,4,I absolutely amazing this books. Customer service helped quickly.,0.584
+2025-06-03,19,4,I absolutely high quality this home & kitchen. Customer service helped quickly.,0.452
+2025-05-12,69,4,Good value for money. I amazing it and will buy again.,0.898
+2024-12-12,86,5,I absolutely amazing this clothing. Colors look slightly different from photos.,0.738
+2025-01-28,79,4,I absolutely love this automotive. Customer service helped quickly.,0.953
+2025-02-09,49,3,"It works average, nothing special. Packaging was poor.",0.371
+2025-03-23,97,5,Very perfect product. Packaging was poor.,0.936
+2025-06-17,83,3,The stationery is decent. Stopped working after a week.,0.207
+2025-10-25,54,3,Customer service helped quickly. It's okay for the price.,0.157
+2025-03-09,13,5,Packaging was poor. I excellent it and will buy again.,0.506
+2025-01-31,13,4,Customer service helped quickly. I high quality it and will buy again.,0.543
+2025-09-07,22,3,Works as described. It's okay for the price.,0.193
+2025-06-08,24,4,Very amazing product. Customer service helped quickly.,0.666
+2025-02-18,23,5,Customer service helped quickly. I high quality it and will buy again.,0.651
+2025-08-05,23,4,Very amazing product. Packaging was poor.,0.706
+2025-01-26,99,4,I absolutely very useful this beauty. Good value for money.,0.433
+2025-03-26,86,4,Very love product. Packaging was poor.,0.56
+2025-06-05,11,5,I absolutely amazing this beauty. Good value for money.,0.457
+2024-12-01,4,4,Very love product. Stopped working after a week.,0.695
+2024-12-17,91,4,Works as described. I high quality it and will buy again.,0.935
+2025-06-22,22,4,I absolutely love this sports. Customer service helped quickly.,0.557
+2025-02-19,29,3,The electronics is decent. Colors look slightly different from photos.,-0.04
+2025-09-17,40,2,Very bad experience with this toys. Stopped working after a week.,-0.124
+2025-02-24,29,5,I absolutely recommended this electronics. Stopped working after a week.,0.735
+2024-12-07,88,4,Delivery was fast. I recommended it and will buy again.,0.95
+2025-08-25,23,4,Customer service helped quickly. I very useful it and will buy again.,0.618
+2025-06-22,6,5,I absolutely amazing this toys. Delivery was fast.,0.796
+2025-06-22,40,5,I absolutely high quality this toys. Works as described.,0.877
+2024-12-12,88,1,Very not worth experience with this clothing. Works as described.,-0.462
+2025-02-05,71,4,I absolutely recommended this books. Delivery was fast.,0.944
+2025-09-19,57,4,Very perfect product. Delivery was fast.,0.884
+2025-09-30,4,4,Very recommended product. Colors look slightly different from photos.,0.5
+2024-11-15,6,1,Very broke experience with this toys. Works as described.,-0.84
+2024-12-10,81,4,Packaging was poor. I perfect it and will buy again.,0.477
+2025-06-07,43,4,Very recommended product. Stopped working after a week.,0.8
+2024-12-30,41,3,Colors look slightly different from photos. It's okay for the price.,0.314
+2025-01-01,88,1,I am broke with the product. Customer service helped quickly.,-0.529
+2025-03-31,48,1,Good value for money. This is bad and not recommended.,-0.941
+2025-01-19,61,4,I absolutely amazing this home & kitchen. Stopped working after a week.,0.821
+2024-12-12,2,4,Very high quality product. Customer service helped quickly.,0.463
+2025-06-20,82,2,I am broke with the product. Good value for money.,-0.268
+2025-07-19,13,3,Packaging was poor. It's okay for the price.,0.369
+2025-01-17,82,3,"It works average, nothing special. Customer service helped quickly.",0.161
+2025-03-30,100,3,Works as described. It's okay for the price.,0.004
+2025-07-23,11,5,Very amazing product. Stopped working after a week.,0.864
+2025-06-03,18,5,Very perfect product. Delivery was fast.,0.843
+2025-01-24,10,4,Stopped working after a week. I love it and will buy again.,0.98
+2025-10-04,15,4,Delivery was fast. I amazing it and will buy again.,0.769
+2025-07-28,24,4,Very amazing product. Works as described.,0.531
+2025-05-30,6,5,Very very useful product. Packaging was poor.,0.487
+2025-02-27,70,4,I absolutely excellent this electronics. Colors look slightly different from photos.,0.657
+2025-07-29,89,5,Packaging was poor. I excellent it and will buy again.,0.722
+2025-02-23,7,3,"It works average, nothing special. Packaging was poor.",0.111
+2025-08-17,85,4,Very love product. Packaging was poor.,0.715
+2025-01-29,50,5,I absolutely amazing this sports. Packaging was poor.,0.661
+2025-05-23,92,5,Delivery was fast. I very useful it and will buy again.,0.496
+2025-10-07,13,5,Very love product. Stopped working after a week.,0.871
+2025-10-15,68,5,I absolutely very useful this sports. Stopped working after a week.,0.841
+2025-11-02,69,4,Works as described. I amazing it and will buy again.,0.458
+2025-10-20,4,4,I absolutely high quality this home & kitchen. Delivery was fast.,0.413
+2024-11-25,6,3,The toys is fine. Good value for money.,0.229
+2025-06-01,81,4,Very very useful product. Works as described.,0.764
+2025-04-03,16,4,I absolutely amazing this grocery. Colors look slightly different from photos.,0.603
+2025-03-29,7,5,I absolutely very useful this electronics. Customer service helped quickly.,0.656
+2025-09-12,7,5,Very high quality product. Good value for money.,0.46
+2025-01-03,93,5,I absolutely excellent this grocery. Delivery was fast.,0.813
+2024-12-14,87,5,Delivery was fast. I amazing it and will buy again.,0.793
+2025-04-17,46,2,Very poor experience with this beauty. Packaging was poor.,-0.418
+2024-11-21,27,3,Delivery was fast. It's okay for the price.,0.27
+2025-04-15,92,4,I absolutely high quality this sports. Delivery was fast.,0.777
+2025-11-05,17,5,Colors look slightly different from photos. I recommended it and will buy again.,0.791
+2025-06-21,12,4,I absolutely amazing this toys. Customer service helped quickly.,0.407
+2025-06-13,48,5,I absolutely love this automotive. Colors look slightly different from photos.,0.599
+2025-04-09,61,4,Very high quality product. Works as described.,0.589
+2025-11-13,50,4,I absolutely amazing this sports. Customer service helped quickly.,0.781
+2025-01-28,25,4,Good value for money. I amazing it and will buy again.,0.548
+2025-09-08,31,5,Very perfect product. Good value for money.,0.677
+2025-01-16,32,4,I absolutely high quality this toys. Delivery was fast.,0.954
+2025-02-11,3,3,"It works average, nothing special. Stopped working after a week.",0.24
+2025-02-11,4,3,The home & kitchen is fine. Delivery was fast.,0.039
+2025-03-11,52,4,I absolutely amazing this books. Colors look slightly different from photos.,0.497
+2025-08-15,63,4,Very excellent product. Customer service helped quickly.,0.843
+2025-02-05,82,5,Very very useful product. Packaging was poor.,0.693
+2025-06-10,14,3,The sports is works. Good value for money.,0.11
+2025-02-13,86,3,"It works as expected, nothing special. Good value for money.",0.391
+2024-12-14,59,3,Stopped working after a week. It's okay for the price.,-0.032
+2025-03-31,61,1,I am terrible with the product. Customer service helped quickly.,-0.59
+2025-08-12,68,4,Very recommended product. Customer service helped quickly.,0.724
+2025-01-06,93,4,I absolutely high quality this grocery. Colors look slightly different from photos.,0.739
+2025-08-20,91,1,I am terrible with the product. Works as described.,-0.359
+2025-05-06,28,5,I absolutely recommended this beauty. Works as described.,0.596
+2025-08-07,69,1,Very not worth experience with this clothing. Customer service helped quickly.,-0.098
+2025-08-09,16,5,I absolutely high quality this grocery. Stopped working after a week.,0.76
+2024-12-25,97,4,Very high quality product. Colors look slightly different from photos.,0.902
+2025-06-30,62,5,Very recommended product. Works as described.,0.636
+2025-01-29,76,5,Very amazing product. Good value for money.,0.577
+2025-03-24,84,5,I absolutely love this home & kitchen. Delivery was fast.,0.572
+2025-04-11,44,4,Very love product. Colors look slightly different from photos.,0.781
+2025-01-19,23,5,I absolutely excellent this automotive. Good value for money.,0.468
+2024-11-29,56,5,Very excellent product. Packaging was poor.,0.47
+2025-09-01,98,4,I absolutely very useful this stationery. Works as described.,0.741
+2024-11-21,10,4,I absolutely amazing this electronics. Stopped working after a week.,0.679
+2024-11-18,67,5,I absolutely recommended this grocery. Customer service helped quickly.,0.698
+2025-03-01,74,5,Colors look slightly different from photos. I perfect it and will buy again.,0.738
+2024-12-29,25,1,I am bad with the product. Packaging was poor.,-0.615
+2025-04-09,8,5,Very amazing product. Delivery was fast.,0.417
+2025-04-02,10,5,Good value for money. I amazing it and will buy again.,0.852
+2025-04-03,67,3,"It works decent, nothing special. Delivery was fast.",0.012
+2025-02-02,69,5,I absolutely perfect this clothing. Customer service helped quickly.,0.546
+2025-07-15,47,4,I absolutely excellent this grocery. Customer service helped quickly.,0.607
+2025-03-31,67,4,I absolutely excellent this grocery. Good value for money.,0.883
+2025-01-24,90,4,Very love product. Packaging was poor.,0.593
+2025-10-15,65,3,The electronics is works. Packaging was poor.,-0.049
+2025-07-05,42,5,Very perfect product. Good value for money.,0.911
+2025-02-14,58,5,I absolutely excellent this electronics. Packaging was poor.,0.453
+2024-12-05,14,5,Stopped working after a week. I high quality it and will buy again.,0.518
+2025-06-26,74,1,Packaging was poor. This is disappointed and not recommended.,-0.29
+2025-04-27,26,4,Very high quality product. Customer service helped quickly.,0.484
+2025-09-06,77,3,The books is okay. Good value for money.,0.233
+2025-02-23,25,5,Very perfect product. Stopped working after a week.,0.996
+2025-01-10,94,4,Very very useful product. Works as described.,0.887
+2025-06-13,84,3,Good value for money. It's okay for the price.,0.381
+2025-08-14,11,4,I absolutely recommended this beauty. Good value for money.,0.632
+2025-08-13,73,1,I am disappointed with the product. Colors look slightly different from photos.,-0.545
+2025-03-25,24,5,Customer service helped quickly. I amazing it and will buy again.,0.426
+2025-01-09,19,4,I absolutely excellent this home & kitchen. Delivery was fast.,0.671
+2025-04-04,42,3,"It works as expected, nothing special. Works as described.",0.342
+2025-06-23,44,3,"It works works, nothing special. Customer service helped quickly.",0.229
+2025-03-26,69,4,Very very useful product. Delivery was fast.,0.926
+2025-03-15,52,4,I absolutely perfect this books. Colors look slightly different from photos.,0.755
+2025-01-17,54,3,Good value for money. It's okay for the price.,0.326
+2025-05-02,59,5,Packaging was poor. I very useful it and will buy again.,0.646
+2025-02-25,81,3,The sports is okay. Works as described.,0.177
+2025-05-04,40,2,Works as described. This is not worth and not recommended.,-0.715
+2025-09-15,87,5,I absolutely excellent this automotive. Delivery was fast.,0.651
+2024-11-17,6,5,Very perfect product. Delivery was fast.,0.537
+2025-01-20,63,4,Delivery was fast. I perfect it and will buy again.,0.681
+2025-06-14,36,5,I absolutely love this sports. Works as described.,0.55
+2025-07-13,90,4,Very high quality product. Colors look slightly different from photos.,0.426
+2025-04-24,69,4,I absolutely love this clothing. Delivery was fast.,0.549
+2025-05-26,30,4,Stopped working after a week. I excellent it and will buy again.,0.697
+2025-06-09,53,5,Very love product. Stopped working after a week.,0.477
+2025-02-27,21,4,Very recommended product. Customer service helped quickly.,0.71
+2025-08-17,29,5,Very love product. Packaging was poor.,0.52
+2025-09-19,8,4,Delivery was fast. I excellent it and will buy again.,0.856
+2025-04-11,26,5,Very amazing product. Packaging was poor.,0.442
+2025-03-18,85,4,I absolutely recommended this home & kitchen. Good value for money.,0.609
+2025-01-22,94,3,Colors look slightly different from photos. It's okay for the price.,0.087
+2024-12-01,95,5,Colors look slightly different from photos. I amazing it and will buy again.,0.464
+2025-10-01,88,4,Very perfect product. Customer service helped quickly.,0.655
+2025-11-12,3,5,I absolutely recommended this beauty. Delivery was fast.,0.535
+2025-08-04,90,5,Very excellent product. Colors look slightly different from photos.,0.714
+2025-09-01,14,1,Colors look slightly different from photos. This is terrible and not recommended.,-0.623
+2025-07-12,21,5,Very love product. Colors look slightly different from photos.,0.693
+2025-06-15,45,5,Stopped working after a week. I love it and will buy again.,0.508
+2025-09-08,39,4,Very recommended product. Stopped working after a week.,0.939
+2025-10-23,22,4,Packaging was poor. I very useful it and will buy again.,0.495
+2025-05-13,48,2,Very not worth experience with this automotive. Customer service helped quickly.,-0.35
+2025-05-22,96,3,Customer service helped quickly. It's okay for the price.,0.104
+2025-07-12,30,3,Customer service helped quickly. It's okay for the price.,0.029
+2025-09-23,47,5,I absolutely amazing this grocery. Delivery was fast.,0.442
+2025-07-23,69,2,I am not worth with the product. Packaging was poor.,-0.318
+2025-06-22,54,2,Very terrible experience with this stationery. Colors look slightly different from photos.,-0.723
+2024-12-21,13,5,Very recommended product. Colors look slightly different from photos.,1.0
+2025-06-10,24,3,Delivery was fast. It's okay for the price.,0.311
+2024-11-28,63,4,Very recommended product. Customer service helped quickly.,0.446
+2025-11-12,23,4,Good value for money. I very useful it and will buy again.,0.736
+2025-06-03,43,5,I absolutely high quality this beauty. Delivery was fast.,0.923
+2025-08-03,16,5,I absolutely excellent this grocery. Works as described.,0.797
+2025-08-10,3,5,Very love product. Delivery was fast.,0.758
+2025-03-09,16,5,Works as described. I amazing it and will buy again.,0.461
+2024-12-01,93,5,Good value for money. I high quality it and will buy again.,0.525
+2025-02-21,11,5,Very love product. Stopped working after a week.,0.531
+2024-11-16,13,5,Colors look slightly different from photos. I high quality it and will buy again.,0.538
+2025-03-10,50,5,Very amazing product. Good value for money.,0.823
+2025-07-20,50,5,Very recommended product. Good value for money.,0.684
+2025-03-04,37,4,Stopped working after a week. I perfect it and will buy again.,0.44
+2025-05-15,25,5,Good value for money. I love it and will buy again.,0.952
+2024-12-03,7,3,The electronics is fine. Colors look slightly different from photos.,-0.011
+2024-12-01,94,5,I absolutely amazing this books. Packaging was poor.,0.47
+2025-09-29,62,5,Delivery was fast. I high quality it and will buy again.,0.815
+2025-02-19,75,1,Packaging was poor. This is broke and not recommended.,-0.6
+2025-04-23,78,3,Good value for money. It's okay for the price.,0.037
+2025-01-08,15,4,Very high quality product. Colors look slightly different from photos.,0.629
+2025-03-26,83,5,Stopped working after a week. I high quality it and will buy again.,0.761
+2024-12-08,22,1,I am bad with the product. Colors look slightly different from photos.,-0.328
+2025-04-04,56,4,Very recommended product. Colors look slightly different from photos.,0.485
+2025-06-14,88,4,I absolutely love this clothing. Good value for money.,0.573
+2025-01-24,21,5,I absolutely perfect this grocery. Stopped working after a week.,0.826
+2024-12-07,6,4,I absolutely excellent this toys. Stopped working after a week.,0.623
+2025-02-10,88,5,Very high quality product. Delivery was fast.,0.425
+2025-03-20,9,3,The books is works. Stopped working after a week.,0.254
+2025-06-25,59,5,Very recommended product. Works as described.,0.634
+2025-07-17,96,3,The beauty is as expected. Stopped working after a week.,0.139
+2025-03-12,41,5,Packaging was poor. I high quality it and will buy again.,0.66
+2024-12-06,63,5,I absolutely excellent this automotive. Customer service helped quickly.,0.514
+2025-11-05,87,4,Very amazing product. Colors look slightly different from photos.,0.779
+2025-04-27,82,4,Delivery was fast. I high quality it and will buy again.,0.719
+2025-07-09,75,4,I absolutely excellent this clothing. Works as described.,0.614
+2025-02-13,53,4,I absolutely recommended this stationery. Good value for money.,0.525
+2024-12-10,30,5,I absolutely love this sports. Packaging was poor.,0.537
+2024-12-27,78,3,The stationery is as expected. Colors look slightly different from photos.,0.189
+2025-06-28,39,5,Very high quality product. Stopped working after a week.,0.64
+2025-01-13,25,2,I am poor with the product. Customer service helped quickly.,-0.195
+2025-03-12,46,3,The beauty is as expected. Delivery was fast.,0.069
+2025-09-03,72,5,Very love product. Delivery was fast.,0.464
+2025-06-22,18,3,"It works average, nothing special. Packaging was poor.",-0.035
+2025-05-16,24,4,Very very useful product. Packaging was poor.,0.833
+2025-09-04,53,5,Colors look slightly different from photos. I very useful it and will buy again.,0.646
+2025-02-27,70,5,I absolutely love this electronics. Stopped working after a week.,0.456
+2025-08-28,79,3,"It works works, nothing special. Customer service helped quickly.",0.383
+2025-06-18,66,3,The books is as expected. Good value for money.,0.222
+2025-08-29,6,4,I absolutely love this toys. Packaging was poor.,0.798
+2025-08-28,25,5,Very love product. Delivery was fast.,0.913
+2024-11-15,28,5,Very amazing product. Delivery was fast.,0.538
+2025-11-14,15,4,Very very useful product. Delivery was fast.,0.734
+2024-12-11,44,5,I absolutely perfect this grocery. Colors look slightly different from photos.,0.421
+2025-02-05,45,5,Very recommended product. Works as described.,0.956
+2025-03-09,6,5,I absolutely amazing this toys. Works as described.,0.968
+2025-05-20,66,5,Stopped working after a week. I perfect it and will buy again.,0.4
+2025-07-17,24,5,Good value for money. I excellent it and will buy again.,0.728
+2025-03-02,48,5,Works as described. I excellent it and will buy again.,0.897
+2025-06-30,22,4,Stopped working after a week. I amazing it and will buy again.,0.99
+2025-10-23,8,5,Delivery was fast. I perfect it and will buy again.,0.779
+2024-11-20,50,5,Customer service helped quickly. I perfect it and will buy again.,0.531
+2025-10-12,71,4,Very excellent product. Delivery was fast.,0.598
+2025-04-08,40,4,Works as described. I love it and will buy again.,0.988
+2025-06-03,65,5,Very very useful product. Stopped working after a week.,0.758
+2025-10-20,52,5,Very love product. Stopped working after a week.,0.827
+2025-06-07,10,5,I absolutely perfect this electronics. Good value for money.,0.516
+2025-03-04,50,4,Very recommended product. Good value for money.,0.802
+2025-08-02,24,5,I absolutely perfect this home & kitchen. Customer service helped quickly.,0.881
+2025-09-12,47,1,Very low quality experience with this grocery. Colors look slightly different from photos.,-0.148
+2025-05-17,35,4,Very high quality product. Delivery was fast.,0.939
+2024-11-15,70,4,Delivery was fast. I very useful it and will buy again.,0.563
+2025-02-16,12,5,I absolutely very useful this toys. Stopped working after a week.,0.678
+2025-03-10,60,5,Very high quality product. Stopped working after a week.,0.487
+2025-10-05,51,4,Very love product. Stopped working after a week.,0.513
+2025-06-02,13,1,Very disappointed experience with this automotive. Stopped working after a week.,-0.9
+2025-10-11,89,5,Colors look slightly different from photos. I high quality it and will buy again.,0.837
+2025-03-17,62,5,Very love product. Stopped working after a week.,0.479
+2025-01-13,71,4,Very high quality product. Good value for money.,0.486
+2024-11-26,82,1,Colors look slightly different from photos. This is broke and not recommended.,-0.112
+2025-10-26,37,4,Customer service helped quickly. I very useful it and will buy again.,0.837
+2025-05-13,61,5,Stopped working after a week. I high quality it and will buy again.,0.614
+2025-01-18,83,4,I absolutely love this stationery. Good value for money.,0.767
+2025-07-02,3,5,Very recommended product. Colors look slightly different from photos.,0.755
+2025-01-01,51,5,I absolutely love this beauty. Good value for money.,0.492
+2025-11-04,61,2,I am terrible with the product. Works as described.,-0.53
+2025-04-01,80,2,Stopped working after a week. This is not worth and not recommended.,-0.727
+2025-03-01,54,5,I absolutely amazing this stationery. Works as described.,0.972
+2024-11-27,4,3,Delivery was fast. It's okay for the price.,0.159
+2025-10-15,74,5,I absolutely high quality this stationery. Customer service helped quickly.,0.671
+2025-11-07,78,3,"It works fine, nothing special. Colors look slightly different from photos.",0.393
+2025-03-24,27,4,Very high quality product. Colors look slightly different from photos.,0.422
+2025-10-05,55,4,I absolutely love this grocery. Works as described.,0.429
+2025-11-08,18,3,"It works average, nothing special. Good value for money.",0.275
+2025-02-10,83,4,Very excellent product. Delivery was fast.,0.434
+2025-07-06,16,4,I absolutely amazing this grocery. Stopped working after a week.,0.583
+2025-04-22,39,5,Stopped working after a week. I recommended it and will buy again.,0.933
+2025-02-05,72,5,Colors look slightly different from photos. I high quality it and will buy again.,0.512
+2025-04-02,21,5,I absolutely love this grocery. Packaging was poor.,0.603
+2025-08-08,49,5,Works as described. I perfect it and will buy again.,0.973
+2025-06-01,91,5,Works as described. I recommended it and will buy again.,0.408
+2025-07-20,97,4,I absolutely excellent this grocery. Customer service helped quickly.,0.882
+2024-12-09,62,4,Very very useful product. Packaging was poor.,0.553
+2025-09-22,66,3,"It works as expected, nothing special. Packaging was poor.",0.136
+2024-12-16,3,5,Packaging was poor. I perfect it and will buy again.,0.525
+2025-11-12,39,3,"It works works, nothing special. Delivery was fast.",0.362
+2025-03-11,62,3,The toys is average. Stopped working after a week.,-0.005
+2025-03-02,71,4,Very amazing product. Customer service helped quickly.,0.442
+2024-12-14,62,5,Works as described. I amazing it and will buy again.,0.918
+2025-02-04,62,5,I absolutely recommended this toys. Works as described.,0.527
+2025-01-31,31,3,The beauty is okay. Good value for money.,0.045
+2025-08-30,57,4,Very amazing product. Customer service helped quickly.,0.987
+2025-01-24,18,4,I absolutely recommended this grocery. Delivery was fast.,0.888
+2025-03-22,44,5,Very perfect product. Colors look slightly different from photos.,0.412
+2025-08-13,86,3,Packaging was poor. It's okay for the price.,0.014
+2025-07-02,4,4,Very recommended product. Stopped working after a week.,0.51
+2025-07-26,53,4,I absolutely high quality this stationery. Colors look slightly different from photos.,0.626
+2025-09-17,82,2,Very poor experience with this electronics. Packaging was poor.,-0.74
+2025-03-18,74,5,I absolutely recommended this stationery. Customer service helped quickly.,0.428
+2025-01-19,46,5,I absolutely perfect this beauty. Stopped working after a week.,0.763
+2025-02-11,2,2,Very poor experience with this sports. Stopped working after a week.,-0.53
+2025-09-22,60,2,Very not worth experience with this toys. Works as described.,-0.766
+2024-12-28,31,5,I absolutely perfect this beauty. Customer service helped quickly.,0.649
+2025-09-04,92,5,Very perfect product. Delivery was fast.,0.463
+2025-07-05,3,3,The beauty is as expected. Delivery was fast.,0.032
+2024-11-25,93,5,Packaging was poor. I high quality it and will buy again.,0.633
+2024-12-20,65,5,I absolutely high quality this electronics. Colors look slightly different from photos.,0.816
+2025-05-24,83,5,Stopped working after a week. I very useful it and will buy again.,0.969
+2025-08-17,10,5,Very amazing product. Good value for money.,0.447
+2025-04-11,87,1,Customer service helped quickly. This is poor and not recommended.,-0.391
+2025-09-26,69,5,I absolutely perfect this clothing. Packaging was poor.,0.532
+2025-01-13,42,4,Good value for money. I recommended it and will buy again.,0.501
+2025-05-25,58,4,Very excellent product. Delivery was fast.,0.691
+2025-08-11,31,4,Delivery was fast. I perfect it and will buy again.,0.803
+2025-10-29,36,5,Very high quality product. Delivery was fast.,0.422
+2025-10-03,40,1,I am low quality with the product. Works as described.,-0.938
+2025-04-04,67,3,The grocery is average. Packaging was poor.,0.358
+2025-07-11,57,4,Very excellent product. Delivery was fast.,0.535
+2025-08-19,37,5,I absolutely excellent this stationery. Colors look slightly different from photos.,0.623
+2025-09-18,63,4,Very love product. Colors look slightly different from photos.,0.452
+2025-09-12,79,3,The automotive is average. Stopped working after a week.,0.162
+2025-08-07,48,5,Delivery was fast. I love it and will buy again.,0.5
+2025-05-22,34,2,Delivery was fast. This is disappointed and not recommended.,-0.278
+2025-05-22,66,4,I absolutely love this books. Colors look slightly different from photos.,0.924
+2025-06-21,6,4,I absolutely very useful this toys. Packaging was poor.,0.671
+2025-05-02,64,5,I absolutely excellent this sports. Works as described.,0.873
+2025-09-28,83,5,I absolutely amazing this stationery. Good value for money.,0.656
+2025-01-25,24,2,Very terrible experience with this home & kitchen. Good value for money.,-0.829
+2024-12-17,33,5,I absolutely high quality this automotive. Works as described.,0.846
+2025-11-02,3,5,Very very useful product. Customer service helped quickly.,0.458
+2025-01-21,45,2,Delivery was fast. This is not worth and not recommended.,-0.1
+2025-01-26,40,3,"It works average, nothing special. Works as described.",0.172
+2025-10-20,36,5,Very perfect product. Good value for money.,0.526
+2025-02-27,80,4,I absolutely excellent this home & kitchen. Delivery was fast.,0.875
+2025-10-25,8,1,I am broke with the product. Customer service helped quickly.,-0.678
+2025-01-08,37,3,Delivery was fast. It's okay for the price.,0.182
+2025-02-22,43,4,Stopped working after a week. I high quality it and will buy again.,0.623
+2025-04-03,28,1,I am low quality with the product. Works as described.,-0.787
+2025-08-14,79,5,I absolutely recommended this automotive. Colors look slightly different from photos.,0.846
+2025-07-30,36,5,Packaging was poor. I perfect it and will buy again.,0.866
+2025-03-09,56,5,Customer service helped quickly. I recommended it and will buy again.,0.865
+2025-08-24,74,4,Stopped working after a week. I love it and will buy again.,0.606
+2025-11-07,56,4,I absolutely very useful this clothing. Colors look slightly different from photos.,0.539
+2025-05-29,55,4,I absolutely love this grocery. Stopped working after a week.,0.977
+2025-09-24,33,4,I absolutely perfect this automotive. Stopped working after a week.,0.6
+2025-01-24,3,5,I absolutely very useful this beauty. Packaging was poor.,0.815
+2025-01-21,4,5,Good value for money. I high quality it and will buy again.,0.634
+2025-10-09,11,5,Colors look slightly different from photos. I very useful it and will buy again.,0.65
+2024-12-08,81,5,I absolutely high quality this sports. Stopped working after a week.,0.956
+2024-12-25,50,5,I absolutely very useful this sports. Works as described.,0.679
+2025-09-14,74,1,Very broke experience with this stationery. Packaging was poor.,-0.372
+2025-04-24,11,4,Very excellent product. Packaging was poor.,0.695
+2025-03-18,64,5,Works as described. I amazing it and will buy again.,0.443
+2025-07-03,77,5,I absolutely love this books. Packaging was poor.,0.734
+2024-12-06,1,5,Very excellent product. Colors look slightly different from photos.,0.449
+2025-04-03,8,4,Colors look slightly different from photos. I excellent it and will buy again.,0.488
+2025-04-14,98,5,I absolutely amazing this stationery. Stopped working after a week.,0.948
+2025-04-13,47,5,Very recommended product. Good value for money.,0.56
+2025-09-22,44,4,I absolutely high quality this grocery. Good value for money.,0.649
+2024-11-20,9,5,Customer service helped quickly. I excellent it and will buy again.,0.83
+2024-12-01,93,5,I absolutely high quality this grocery. Packaging was poor.,0.891
+2025-03-15,40,4,Very love product. Delivery was fast.,0.785
+2024-12-10,66,3,The books is fine. Delivery was fast.,0.385
+2024-11-24,23,4,I absolutely very useful this automotive. Customer service helped quickly.,0.989
+2025-09-01,19,4,Very love product. Packaging was poor.,0.794
+2025-06-06,49,4,I absolutely recommended this automotive. Good value for money.,0.428
+2024-12-12,58,4,I absolutely recommended this electronics. Packaging was poor.,0.701
+2025-06-03,1,3,Packaging was poor. It's okay for the price.,0.115
+2025-03-09,62,1,Very bad experience with this toys. Works as described.,-0.351
+2025-09-02,99,5,Very perfect product. Delivery was fast.,0.847
+2025-10-11,78,5,Packaging was poor. I perfect it and will buy again.,0.892
+2025-10-30,73,4,Very amazing product. Colors look slightly different from photos.,0.864
+2025-10-22,19,3,The home & kitchen is average. Stopped working after a week.,0.286
+2025-01-06,68,2,I am disappointed with the product. Colors look slightly different from photos.,-0.05
+2025-02-16,66,4,Good value for money. I very useful it and will buy again.,0.584
+2025-03-21,85,5,I absolutely high quality this home & kitchen. Packaging was poor.,0.736
+2025-02-24,79,5,Very recommended product. Works as described.,0.615
+2025-03-27,25,3,The home & kitchen is as expected. Colors look slightly different from photos.,0.233
+2024-11-22,19,4,Delivery was fast. I excellent it and will buy again.,0.609
+2025-07-12,38,1,Packaging was poor. This is terrible and not recommended.,-1.0
+2025-05-10,67,5,Packaging was poor. I high quality it and will buy again.,0.88
+2025-03-10,37,4,I absolutely recommended this stationery. Works as described.,0.487
+2025-07-14,35,3,The grocery is as expected. Colors look slightly different from photos.,0.084
+2025-08-28,7,1,Delivery was fast. This is low quality and not recommended.,-0.18
+2025-09-06,73,5,Very love product. Customer service helped quickly.,0.694
+2025-08-07,48,4,Works as described. I perfect it and will buy again.,0.655
+2025-07-29,33,4,Very high quality product. Packaging was poor.,0.526
+2025-09-17,60,4,Customer service helped quickly. I amazing it and will buy again.,0.457
+2025-09-09,80,5,Works as described. I recommended it and will buy again.,0.95
+2025-09-12,17,4,Very recommended product. Customer service helped quickly.,0.956
+2025-06-26,14,5,I absolutely very useful this sports. Colors look slightly different from photos.,0.516
+2025-06-03,87,4,I absolutely love this automotive. Works as described.,0.431
+2025-03-14,77,2,Very disappointed experience with this books. Customer service helped quickly.,-0.091
+2025-07-22,83,5,I absolutely very useful this stationery. Packaging was poor.,0.598
+2025-01-24,1,3,The home & kitchen is fine. Works as described.,0.136
+2025-07-13,62,5,I absolutely very useful this toys. Good value for money.,0.967
+2025-06-13,59,5,Very amazing product. Stopped working after a week.,0.828
+2025-10-14,24,1,I am low quality with the product. Good value for money.,-0.126
+2025-08-08,11,4,I absolutely perfect this beauty. Stopped working after a week.,0.432
+2025-01-05,93,4,Works as described. I love it and will buy again.,0.988
+2025-07-30,21,4,Very high quality product. Packaging was poor.,0.945
+2025-01-11,58,4,I absolutely perfect this electronics. Works as described.,0.773
+2025-01-01,60,5,Very high quality product. Works as described.,0.974
+2024-12-19,14,5,I absolutely amazing this sports. Good value for money.,0.432
+2025-04-16,17,4,Very excellent product. Customer service helped quickly.,0.714
+2025-03-05,26,5,Very love product. Colors look slightly different from photos.,0.569
+2025-09-23,80,3,"It works average, nothing special. Delivery was fast.",0.002
+2025-01-27,75,5,I absolutely perfect this clothing. Good value for money.,0.815
+2025-02-16,5,5,Good value for money. I very useful it and will buy again.,0.499
+2024-12-16,3,3,"It works as expected, nothing special. Customer service helped quickly.",0.015
+2025-10-03,30,5,Good value for money. I excellent it and will buy again.,0.873
+2025-05-13,84,1,Stopped working after a week. This is terrible and not recommended.,-0.881
+2025-06-22,80,4,I absolutely love this home & kitchen. Customer service helped quickly.,0.835
+2025-06-26,53,3,The stationery is fine. Good value for money.,0.19
+2025-10-16,28,3,"It works fine, nothing special. Customer service helped quickly.",0.249
+2025-02-24,88,5,Works as described. I excellent it and will buy again.,0.595
+2025-11-01,77,3,Customer service helped quickly. It's okay for the price.,0.2
+2025-07-24,62,4,I absolutely very useful this toys. Colors look slightly different from photos.,0.52
+2025-11-03,64,5,Very excellent product. Packaging was poor.,0.972
+2025-09-26,92,3,Good value for money. It's okay for the price.,0.0
+2025-01-23,90,5,Packaging was poor. I perfect it and will buy again.,0.814
+2025-02-11,59,1,I am terrible with the product. Customer service helped quickly.,-0.353
+2025-07-26,67,3,"It works works, nothing special. Good value for money.",0.077
+2025-06-04,61,4,Stopped working after a week. I love it and will buy again.,0.629
+2025-06-12,95,2,I am not worth with the product. Good value for money.,-0.659
+2025-07-21,86,1,I am not worth with the product. Customer service helped quickly.,-0.61
+2025-10-31,58,5,Customer service helped quickly. I excellent it and will buy again.,0.983
+2025-03-14,75,4,I absolutely high quality this clothing. Packaging was poor.,0.617
+2024-11-23,75,1,I am low quality with the product. Delivery was fast.,-0.241
+2025-05-23,84,5,I absolutely love this home & kitchen. Good value for money.,0.754
+2025-08-31,36,5,Very recommended product. Colors look slightly different from photos.,0.896
+2025-04-25,82,4,I absolutely recommended this electronics. Customer service helped quickly.,0.607
+2025-11-11,98,5,Packaging was poor. I high quality it and will buy again.,0.447
+2025-11-02,82,5,I absolutely excellent this electronics. Colors look slightly different from photos.,0.595
+2025-04-25,76,1,I am poor with the product. Colors look slightly different from photos.,-0.269
+2025-10-18,45,4,I absolutely perfect this sports. Colors look slightly different from photos.,0.671
+2025-07-21,28,5,Very amazing product. Packaging was poor.,0.578
+2025-11-13,11,4,I absolutely perfect this beauty. Delivery was fast.,0.515
+2024-11-26,16,5,Packaging was poor. I love it and will buy again.,0.403
+2025-03-04,5,3,The home & kitchen is decent. Packaging was poor.,0.237
+2025-07-21,2,5,Works as described. I very useful it and will buy again.,0.891
+2025-07-31,3,3,Delivery was fast. It's okay for the price.,0.265
+2025-05-22,62,3,Customer service helped quickly. It's okay for the price.,0.021
+2025-06-30,37,5,Works as described. I love it and will buy again.,0.687
+2025-02-20,8,3,"It works okay, nothing special. Customer service helped quickly.",0.37
+2025-08-31,47,5,I absolutely perfect this grocery. Stopped working after a week.,0.901
+2025-04-30,41,5,Very love product. Colors look slightly different from photos.,0.869
+2025-06-08,29,5,I absolutely recommended this electronics. Colors look slightly different from photos.,0.777
+2024-11-26,39,3,The clothing is decent. Good value for money.,0.143
+2025-04-19,14,4,Customer service helped quickly. I recommended it and will buy again.,0.823
+2025-01-02,84,4,Very high quality product. Customer service helped quickly.,0.991
+2025-09-04,84,1,Very terrible experience with this home & kitchen. Works as described.,-0.306
+2025-07-03,12,5,Very high quality product. Packaging was poor.,0.846
+2025-01-20,52,5,I absolutely love this books. Colors look slightly different from photos.,0.706
+2025-11-12,50,2,Very disappointed experience with this sports. Colors look slightly different from photos.,-0.608
+2025-08-14,70,5,Colors look slightly different from photos. I perfect it and will buy again.,0.609
+2025-07-24,92,4,Very excellent product. Customer service helped quickly.,0.557
+2025-07-29,70,5,Very high quality product. Good value for money.,0.513
+2025-06-23,90,5,Very amazing product. Packaging was poor.,0.73
+2025-02-11,32,5,I absolutely excellent this toys. Good value for money.,0.637
+2025-08-28,27,4,I absolutely love this grocery. Packaging was poor.,0.631
+2025-07-08,2,3,Customer service helped quickly. It's okay for the price.,0.019
+2024-12-14,3,3,Customer service helped quickly. It's okay for the price.,-0.002
+2025-05-21,39,5,Very high quality product. Packaging was poor.,0.77
+2025-04-04,75,3,The clothing is okay. Packaging was poor.,0.217
+2025-02-14,77,5,Very high quality product. Colors look slightly different from photos.,0.41
+2024-12-27,95,1,I am poor with the product. Works as described.,-0.322
+2025-05-14,20,4,Colors look slightly different from photos. I perfect it and will buy again.,0.563
+2024-12-26,99,4,Packaging was poor. I amazing it and will buy again.,0.996
+2025-05-21,96,5,I absolutely very useful this beauty. Delivery was fast.,0.963
+2025-07-05,33,5,Colors look slightly different from photos. I perfect it and will buy again.,0.529
+2025-07-26,37,3,The stationery is average. Packaging was poor.,0.389
+2025-07-18,54,4,Very very useful product. Packaging was poor.,0.601
+2025-07-17,51,5,Very perfect product. Good value for money.,0.688
+2025-05-29,26,2,I am disappointed with the product. Customer service helped quickly.,-0.345
+2025-01-12,3,5,I absolutely recommended this beauty. Good value for money.,0.418
+2025-03-17,95,3,Customer service helped quickly. It's okay for the price.,0.28
+2025-09-02,69,5,Very perfect product. Packaging was poor.,0.735
+2025-06-13,93,3,The grocery is okay. Delivery was fast.,0.042
+2025-01-02,33,3,Packaging was poor. It's okay for the price.,0.318
+2025-04-18,51,5,Very amazing product. Good value for money.,0.605
+2025-01-25,17,4,Very high quality product. Works as described.,0.505
+2025-03-15,96,3,Works as described. It's okay for the price.,0.113
+2025-04-01,56,2,Good value for money. This is poor and not recommended.,-0.273
+2025-08-04,56,5,Very amazing product. Good value for money.,0.634
+2025-07-26,78,4,Very recommended product. Customer service helped quickly.,0.685
+2025-01-08,26,2,Delivery was fast. This is broke and not recommended.,-0.956
+2025-04-13,30,5,Very recommended product. Works as described.,0.594
+2025-05-05,94,5,Stopped working after a week. I excellent it and will buy again.,0.923
+2025-06-06,62,4,Very love product. Customer service helped quickly.,0.717
+2024-12-04,50,5,I absolutely recommended this sports. Works as described.,0.576
+2025-04-06,65,5,Customer service helped quickly. I amazing it and will buy again.,0.929
+2025-07-29,66,5,I absolutely high quality this books. Delivery was fast.,0.718
+2025-04-04,81,5,I absolutely high quality this sports. Customer service helped quickly.,0.467
+2024-11-20,50,4,Customer service helped quickly. I excellent it and will buy again.,0.972
+2024-12-12,72,5,Customer service helped quickly. I excellent it and will buy again.,0.745
+2025-06-25,84,4,I absolutely recommended this home & kitchen. Stopped working after a week.,0.604
+2025-05-14,29,4,I absolutely high quality this electronics. Packaging was poor.,0.597
+2025-11-08,81,4,Very perfect product. Colors look slightly different from photos.,0.934
+2025-04-26,6,5,Very love product. Delivery was fast.,0.999
+2025-02-04,82,3,The electronics is average. Colors look slightly different from photos.,0.164
+2025-09-04,53,5,Good value for money. I high quality it and will buy again.,0.884
+2025-02-07,76,5,Customer service helped quickly. I high quality it and will buy again.,0.833
+2025-09-30,58,5,Works as described. I perfect it and will buy again.,0.588
+2025-06-05,25,5,Delivery was fast. I excellent it and will buy again.,0.604
+2025-04-15,83,1,Delivery was fast. This is not worth and not recommended.,-0.752
+2025-10-29,88,4,Very amazing product. Stopped working after a week.,0.93
+2025-08-07,99,5,I absolutely very useful this beauty. Delivery was fast.,0.735
+2025-06-07,52,5,Customer service helped quickly. I very useful it and will buy again.,0.864
+2025-09-05,40,5,I absolutely excellent this toys. Delivery was fast.,0.906
+2024-12-08,36,5,Good value for money. I perfect it and will buy again.,0.58
+2025-06-27,48,5,I absolutely excellent this automotive. Packaging was poor.,0.433
+2024-12-02,45,5,I absolutely recommended this sports. Customer service helped quickly.,0.561
+2025-04-02,34,4,I absolutely high quality this clothing. Customer service helped quickly.,0.999
+2025-02-06,56,5,I absolutely love this clothing. Works as described.,0.904
+2025-01-26,74,1,Very not worth experience with this stationery. Works as described.,-0.496
+2025-07-11,42,4,Very perfect product. Customer service helped quickly.,0.81
+2025-05-14,83,1,Customer service helped quickly. This is poor and not recommended.,-0.599
+2025-07-22,71,4,Very very useful product. Delivery was fast.,0.427
+2025-06-21,41,4,Colors look slightly different from photos. I love it and will buy again.,0.947
+2025-09-26,49,1,Delivery was fast. This is poor and not recommended.,-0.478
+2025-04-29,16,4,Stopped working after a week. I love it and will buy again.,0.883
+2025-04-05,96,4,Very love product. Good value for money.,0.513
+2024-11-24,79,4,I absolutely recommended this automotive. Packaging was poor.,0.783
+2025-05-15,85,4,Very amazing product. Works as described.,0.428
+2025-04-13,45,4,Customer service helped quickly. I high quality it and will buy again.,0.695
+2025-01-19,76,5,Works as described. I very useful it and will buy again.,0.449
+2025-09-30,18,4,Very love product. Packaging was poor.,0.563
+2025-10-15,60,5,I absolutely love this toys. Stopped working after a week.,0.761
+2025-05-19,46,5,I absolutely recommended this beauty. Packaging was poor.,0.766
+2025-02-22,27,4,I absolutely high quality this grocery. Stopped working after a week.,0.452
+2025-05-06,57,1,Delivery was fast. This is broke and not recommended.,-0.513
+2025-09-08,89,4,Colors look slightly different from photos. I amazing it and will buy again.,0.851
+2025-01-03,85,4,Very perfect product. Packaging was poor.,0.485
+2025-10-30,91,5,Packaging was poor. I very useful it and will buy again.,0.449
+2025-09-28,30,3,Stopped working after a week. It's okay for the price.,0.08
+2025-11-06,73,5,Very high quality product. Delivery was fast.,0.788
+2025-03-24,6,3,The toys is works. Colors look slightly different from photos.,0.365
+2024-12-16,88,5,Very amazing product. Stopped working after a week.,0.743
+2025-09-22,26,4,Good value for money. I perfect it and will buy again.,0.819
+2025-09-20,29,4,Very high quality product. Customer service helped quickly.,0.872
+2025-06-02,2,5,Colors look slightly different from photos. I recommended it and will buy again.,0.49
+2025-06-11,10,4,I absolutely high quality this electronics. Colors look slightly different from photos.,0.408
+2025-01-20,72,5,Works as described. I recommended it and will buy again.,0.923
+2025-01-27,62,4,I absolutely very useful this toys. Packaging was poor.,0.756
+2025-05-20,15,4,Delivery was fast. I love it and will buy again.,0.933
+2025-06-19,75,5,I absolutely love this clothing. Delivery was fast.,0.448
+2025-03-18,49,5,Very love product. Customer service helped quickly.,0.616
+2025-03-25,85,5,Very very useful product. Good value for money.,0.746
+2025-01-23,39,1,Customer service helped quickly. This is broke and not recommended.,-0.971
+2025-09-15,81,4,Customer service helped quickly. I recommended it and will buy again.,0.954
+2025-02-26,16,4,Good value for money. I amazing it and will buy again.,0.547
+2025-07-28,66,4,I absolutely perfect this books. Packaging was poor.,0.826
+2025-04-08,46,3,"It works average, nothing special. Works as described.",0.065
+2025-06-29,72,5,Very recommended product. Works as described.,0.859
+2025-01-28,38,4,Very love product. Customer service helped quickly.,0.798
+2025-09-14,97,4,Very perfect product. Works as described.,0.521
+2025-08-08,56,4,I absolutely recommended this clothing. Delivery was fast.,0.679
+2025-06-13,99,1,Very low quality experience with this beauty. Colors look slightly different from photos.,-0.439
+2025-07-31,34,4,Packaging was poor. I high quality it and will buy again.,0.524
+2025-07-01,79,5,Good value for money. I very useful it and will buy again.,0.795
+2025-04-04,69,4,I absolutely amazing this clothing. Stopped working after a week.,0.652
+2025-11-11,54,5,I absolutely very useful this stationery. Good value for money.,0.434
+2025-01-21,90,1,Very disappointed experience with this toys. Stopped working after a week.,-0.095
+2025-07-07,33,4,Colors look slightly different from photos. I perfect it and will buy again.,0.672
+2024-12-01,80,5,Packaging was poor. I excellent it and will buy again.,0.6
+2025-08-19,63,4,Very amazing product. Works as described.,0.988
+2024-12-10,85,5,I absolutely high quality this home & kitchen. Stopped working after a week.,0.677
+2025-01-20,4,5,Colors look slightly different from photos. I very useful it and will buy again.,0.607
+2025-03-19,26,5,Very perfect product. Colors look slightly different from photos.,0.503
+2025-05-17,38,4,Very very useful product. Works as described.,0.75
+2025-08-15,36,5,Stopped working after a week. I excellent it and will buy again.,0.89
+2025-03-01,39,4,Delivery was fast. I very useful it and will buy again.,0.818
+2025-01-15,56,5,Customer service helped quickly. I perfect it and will buy again.,0.653
+2025-10-01,22,5,Very amazing product. Good value for money.,0.94
+2024-12-14,25,4,Customer service helped quickly. I high quality it and will buy again.,0.718
+2025-09-08,20,5,I absolutely very useful this home & kitchen. Delivery was fast.,0.487
+2025-04-07,94,5,Very high quality product. Works as described.,0.616
+2025-05-31,82,4,Customer service helped quickly. I excellent it and will buy again.,0.573
+2025-10-10,69,5,I absolutely recommended this clothing. Customer service helped quickly.,0.676
+2025-04-13,20,4,Good value for money. I love it and will buy again.,0.922
+2025-11-04,96,1,Stopped working after a week. This is terrible and not recommended.,-0.708
